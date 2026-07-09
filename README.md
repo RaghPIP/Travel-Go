@@ -122,7 +122,7 @@ travel-and-go/
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 
 
-Project updated by Rithik 
+Travel-Go Project updated by Rithik 
 6. Open a Pull Request
 
 ## License
